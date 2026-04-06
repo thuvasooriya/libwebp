@@ -1,0 +1,49 @@
+.{
+    .name = .libwebp,
+    .version = "1.6.0",
+    .fingerprint = 0xa2496aa710a39eeb,
+    .minimum_zig_version = "0.15.2",
+    .dependencies = .{
+        .zig_build_helper = .{
+            .url = "git+https://github.com/thuvasooriya/zig-build-helper.git#main",
+            .hash = "zig_build_helper-0.1.0-R4iqbKZ7AACrLlgp90FWp48lKilvLrSEARt3lPv-SpN2",
+        },
+        .upstream = .{
+            .url = "git+https://github.com/webmproject/libwebp#45102247a82396fabac5241c64305b13ed711335",
+            .hash = "N-V-__8AALJcfABOka0_KUWnoI82_KgZ__LpxCZulir3eYsl",
+        },
+        .libpng = .{
+            .url = "git+https://github.com/allyourcodebase/libpng#4783adcb3b8ed0e3d5032a3434059be594755f57",
+            .hash = "libpng-1.6.53-oiaFGtwqAAB2XTxMgi4dG96BUO-0_BtUFtxKraIwq6-w",
+            .lazy = true,
+        },
+        .@"libjpeg-turbo" = .{
+            .url = "git+https://github.com/thuvasooriya/libjpeg-turbo.git#main",
+            .hash = "libjpeg_turbo-3.1.0-csqIDQ97AADTJON3LOBZ9SC7ySuyEnSNu-C7ycNgAF4b",
+            .lazy = true,
+        },
+        .giflib = .{
+            .url = "git+https://github.com/thuvasooriya/giflib.git#main",
+            .hash = "giflib-5.2.2-olwgoNIgAAAwa5VZ55-ABbtMbPcU_az3_z2O678o963H",
+            .lazy = true,
+        },
+        .libtiff = .{
+            .url = "git+https://github.com/thuvasooriya/libtiff.git#main",
+            .hash = "libtiff-4.7.1-plbMHntrAAB0azeYMMDzEaeefUBwvzc3PkFkb-sBYhHv",
+            .lazy = true,
+        },
+        .sdl = .{
+            .url = "git+https://github.com/allyourcodebase/sdl#25dc764272bf117198f3cd6f44f52dae5c45d60a",
+            .hash = "SDL-2.32.10-JToi38G1EgFICTNzwfhy7XOMuWw7gN1xDvPOQ5CCoI8R",
+            .lazy = true,
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "LICENSE",
+        "README.md",
+        "COPYING",
+        "PATENTS",
+    },
+}
